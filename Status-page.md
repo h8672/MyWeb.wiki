@@ -1,7 +1,10 @@
 # Status page
 I continue to add updates to this page and then make a different page where I move these updates when a month or 3 changes to make some bigger changelogs for different years. I don't personally think it will be that big of a project, but I think my view of this might change at a time.
 
-Status: **Summing the plans...**
+Status: **Finding techniques to make required items**
+
+## Update 1: 13.5.2017
+Added project plan, it looks good for me. Haven't made RSS feed before and not sure if I can read RSS feed with JS. I think of finding and adding some of the techniques to the another page because I'm not at my PC right now. So I keep making plans a little longer.
 
 ## Update 0: 13.5.2017
 I added some folders to the site. I think I will be naming the style and script files for certain use and link them to the pages where they are in use using a compile style or script file. I try to first implement as much as possible stuff in CSS to speed the preview and then make the needed javascript to make actions.
