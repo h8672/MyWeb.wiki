@@ -2,11 +2,17 @@
 
 In this website project, I will be making these template pages. They are not final and the content might change in the future.
 
+## For users
 * Main page, shows the latest changes in the site and a welcome text...
 * Blog page, a stylish blog for a site using the adjustable content. Kinda like Iris page in marvels Flash series...
 * Project Preview page, show your old projects and let the people see them.
 * Contact page, let the people know how to contact you.
 * (To be continued?)
+
+## For admins
+* Add blog post page, adds a blog post to the site.
+* Add a project preview post page, add new or old projects.
+* Change contact information page, easy way to change contact page data.
 
 This website template will not have:
 * a login system. If you want to use this, it should be quite easy to implement.
@@ -17,6 +23,6 @@ Technologies used on this website template:
 * CSS
 * JS
 
-Note: JS can maybe be reimplemented for angular2 website... There's a great webpack that shows different options to do it. I've used it in a project [here in github.](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus)
+Note: JS can maybe be reimplemented for angular2 website... There's a great web pack that shows different options to do it. I've used it in a project [here in github.](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus)
 
 I will be using Atom for coding.
