@@ -26,9 +26,10 @@ This website template will not have:
 * (maybe more?)
 
 Technologies used on this website template:
-* HTML5
-* CSS
-* JS
+* HTML5 (Hypertext Markup Language)
+* CSS (Cascading Style Sheets)
+* JS (JavaScript)
+* RSS (Really Simple Syndication)
 
 Note: JS can maybe be reimplemented for angular2 website... There's a great web pack that shows different options to do it. I've used it in a project [here in github.](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus)
 
