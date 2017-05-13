@@ -26,3 +26,6 @@ Technologies used on this website template:
 Note: JS can maybe be reimplemented for angular2 website... There's a great web pack that shows different options to do it. I've used it in a project [here in github.](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus)
 
 I will be using Atom for coding.
+Thinking of testing the page with testing tools: First, make a test and then make a website to make the test valid.
+* Robot Framework with Selenium. Tester for the website that tests the page when the test is run and find the objects in there.
+* Testlink, to make the tests and log the results. It can be linked to a Github project.
