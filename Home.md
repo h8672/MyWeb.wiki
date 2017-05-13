@@ -6,7 +6,7 @@ In this website I will be making these pages, this is not final and the content 
 * Blog page, a stylish blog for a site using the adjustable content. Kinda like Iris page in marvels Flash series...
 * Project Preview page, show your old projects and let the people see them.
 * Contact page, let the people know how to contact you.
-* ()
+* (To be continued?)
 
 This website template will not have:
 * a login system. If you want to use this, it should be quite easy to implement.
