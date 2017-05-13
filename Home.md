@@ -1,6 +1,6 @@
-Welcome to the MyWeb wiki!
+# Welcome to the MyWeb wiki!
 
-In this website I will be making these pages, this is not final and the content might change in future.
+In this website project, I will be making these template pages. They are not final and the content might change in the future.
 
 * Main page, shows the latest changes in the site and a welcome text...
 * Blog page, a stylish blog for a site using the adjustable content. Kinda like Iris page in marvels Flash series...
