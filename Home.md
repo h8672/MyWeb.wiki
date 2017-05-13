@@ -19,4 +19,4 @@ Technologies used on this website template:
 
 Note: JS can maybe be reimplemented for angular2 website... There's a great webpack that shows different options to do it. I've used it in a project [here in github.](https://github.com/Jamk-IT-Tuntikirjaus/Jamk-IT-Tuntikirjaus)
 
-
+I will be using Atom for coding.
