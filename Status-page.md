@@ -4,7 +4,7 @@ I continue to add updates to this page and then make a different page where I mo
 ## Update 0: 13.5.2017
 I added some folders to the site. I think I will be naming the style and script files for certain use and link them to the pages where they are in use using a compile style or script file. I try to first implement as much as possible stuff in CSS to speed the preview and then make the needed javascript to make actions.
 
-* Project folder contains pages for administration use. These pages you should only be accessed when you are using a server where the website is.
+* Project folder contains pages for administration use. These pages you should only be able to access when you are using a server where the website is.
     * View folder contains pages that common viewers use. The shared content is in here
         * Styles folder contains all CSS files.
         * Scripts folder contains all JS files.
