@@ -1,7 +1,10 @@
 # Status page
 I continue to add updates to this page and then make a different page where I move these updates when a month or 3 changes to make some bigger changelogs for different years. I don't personally think it will be that big of a project, but I think my view of this might change at a time.
 
-Status: **Finding techniques to make required items**
+Status: **Slowly starting to make this**
+
+## Update 2: 10.1.2018
+Added personal portfolio to the page and I think I will start making the project now. I plan on starting by adding admin functions like create a log file where messages will end up when changes are made and add line to file. They are used in the admin pages when required.
 
 ## Update 1: 13.5.2017
 Added project plan, it looks good for me. Haven't made RSS feed before and not sure if I can read RSS feed with JS. I think of finding and adding some of the techniques to the another page because I'm not at my PC right now. So I keep making plans a little longer.
